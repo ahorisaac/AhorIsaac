@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="44" viewBox="0 0 850 44" font-family="ui-rounded,'Segoe UI',system-ui,sans-serif">
+  <defs>
+    <linearGradient id="bar2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCEBFF"/><stop offset="1" stop-color="#F2F8FF"/>
+    </linearGradient>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="200%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#1E4E9C" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect x="8" y="4" width="834" height="32" rx="16" fill="url(#bar2)" filter="url(#soft2)" stroke="#fff" stroke-opacity=".7"/>
+  <circle cx="34" cy="20" r="5" fill="#2563EB"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="50" y="25" font-size="12" fill="#2F5D9E">LIVE — rendering solutions at 60 fps</text>
+  <text x="818" y="25" text-anchor="end" font-size="12" font-weight="700" fill="#123A6B">CLAY OS · azure ambience</text>
+</svg>
