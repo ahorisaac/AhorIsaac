@@ -84,7 +84,12 @@ test("Developer ✔", () => {
 <img src="https://img.shields.io/badge/03-ARENA-2563EB?style=flat-square&labelColor=0B2545" />
 <br/><br/>
 
-<img src="https://i.ibb.co/598n90P/ai-github-fighter.png" alt="img" width="500" height="500" />
+<div align="center">
+<img src="assets/images/hrc-logo_png.png" alt="img" width="100" height="100" />
+</div>
+
+<br />
+
 <img src="assets/clay/pedestal.svg" width="500" />
 
 <br/>
