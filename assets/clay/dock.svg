@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="54" viewBox="0 0 850 54">
+  <defs>
+    <linearGradient id="shelf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCEBFF"/><stop offset="1" stop-color="#BFD9F2"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="425" cy="46" rx="310" ry="6" fill="#1E4E9C" opacity=".12"/>
+  <rect x="25" y="8" width="800" height="28" rx="14" fill="url(#shelf)" stroke="#fff" stroke-opacity=".8"/>
+  <rect x="42" y="12" width="766" height="6" rx="3" fill="#fff" opacity=".5"/>
+  <circle cx="425" cy="22" r="4.5" fill="#2563EB"><animate attributeName="opacity" values=".9;.4;.9" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
