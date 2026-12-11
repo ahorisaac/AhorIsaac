@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="54" viewBox="0 0 850 54" font-family="ui-rounded,'Segoe UI',system-ui,sans-serif">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4FAFF"/><stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1E4E9C" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect x="8" y="6" width="834" height="42" rx="21" fill="url(#bar)" filter="url(#soft)" stroke="#fff" stroke-opacity=".7"/>
+  <circle cx="36" cy="27" r="7" fill="#A7CDFF"/><circle cx="34" cy="25" r="2" fill="#fff" opacity=".6"/>
+  <circle cx="60" cy="27" r="7" fill="#6FA8FF"/><circle cx="58" cy="25" r="2" fill="#fff" opacity=".6"/>
+  <circle cx="84" cy="27" r="7" fill="#2F6FE4"><animate attributeName="r" values="7;8;7" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="82" cy="25" r="2" fill="#fff" opacity=".6"/>
+  <text x="425" y="32" text-anchor="middle" font-size="14" font-weight="600" fill="#2F5D9E">ahor@royal-court : ~/profile — viewport</text>
+  <rect x="726" y="17" width="46" height="20" rx="10" fill="#fff" opacity=".85"/>
+  <circle cx="761" cy="27" r="7" fill="#2563EB"/>
+  <rect x="782" y="17" width="38" height="20" rx="10" fill="#BFD9F2"/>
+  <circle cx="792" cy="27" r="7" fill="#fff"/>
+</svg>
