@@ -22,6 +22,7 @@
 
 <br />
 <br />
+<br />
 
 <a href="hrc.is-a.dev/">
 <img width="1356" height="680" alt="aiportfolio" src="https://github.com/user-attachments/assets/f4d92b46-9963-45f2-b926-d2c30e3ed875" />
@@ -167,9 +168,9 @@ test("Developer ✔", () => {
        corners + soft shadow baked in, and swap the src — same links.
      ═══════════════════════════════════════════════════════════════ -->
 <div align="center" id="project-dock">
-  <a href="https://github.com/AhorIsaac/PROJECT-1"><img src="assets/clay/project-card.svg" width="260" alt="Selected project 1" /></a>&nbsp;
-  <a href="https://github.com/AhorIsaac/PROJECT-2"><img src="assets/clay/project-card.svg" width="260" alt="Selected project 2" /></a>&nbsp;
-  <a href="https://github.com/AhorIsaac/PROJECT-3"><img src="assets/clay/project-card.svg" width="260" alt="Selected project 3" /></a>
+  <a href="https://icademic.netlify.app"><img src="assets/clay/icademic.svg" width="260" alt="Selected project 1" /></a>&nbsp;
+  <a href="https://hrc.is-a.dev/"><img src="assets/clay/brightlife.svg" width="260" alt="Selected project 2" /></a>&nbsp;
+  <a href="https://fagistics.netlify.app"><img src="assets/clay/fagistics.svg" width="260" alt="Selected project 3" /></a>
   <br/>
   <img src="assets/clay/dock.svg" width="850" />
   <br/>
